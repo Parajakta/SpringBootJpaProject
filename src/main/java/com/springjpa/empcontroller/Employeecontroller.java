@@ -60,6 +60,8 @@ public class Employeecontroller
 	@PutMapping("/{id}")
 	public Employee updateEmpCntrl(@PathVariable (value = "id") long id,@RequestBody Employee emp)
 	{
+		
+		
 		return employeeserice.updateEmpl(id, emp);
 		
 	}
