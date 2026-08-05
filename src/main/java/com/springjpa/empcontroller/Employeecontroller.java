@@ -55,6 +55,7 @@ public class Employeecontroller
 	public void deleteEmpCntrl(@PathVariable (value = "id") long id)
 	{
 		employeeserice.deleteEmp(id);
+		
 	}
 	
 	@PutMapping("/{id}")
